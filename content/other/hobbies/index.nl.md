@@ -1,7 +1,13 @@
 ---
 title: "Hobby's"
 description: "Persoonlijke hobby's en interesses."
-showTableOfContents: true
+weight: 3
+showDate: false
+showTableOfContents: false
+showHero: true
+heroStyle: "background"
+layoutBackgroundBlur: true
+layoutBackgroundHeaderSpace: true 
 ---
 
 ## Creatief

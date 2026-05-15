@@ -1,7 +1,13 @@
 ---
 title: "Skills"
 description: "Skills and competencies."
-showTableOfContents: true
+weight: 2
+showDate: false
+showTableOfContents: false
+showHero: true
+heroStyle: "background"
+layoutBackgroundBlur: true
+layoutBackgroundHeaderSpace: true 
 ---
 
 ## Community & Academic Involvement

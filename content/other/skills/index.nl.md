@@ -1,7 +1,13 @@
 ---
 title: "Vaardigheden"
 description: "Vaardigheden en competenties."
-showTableOfContents: true
+weight: 2
+showDate: false
+showTableOfContents: false
+showHero: true
+heroStyle: "background"
+layoutBackgroundBlur: true
+layoutBackgroundHeaderSpace: true 
 ---
 
 ## Community & Academische Betrokkenheid

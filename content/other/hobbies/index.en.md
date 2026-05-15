@@ -1,7 +1,13 @@
 ---
 title: "Hobbies"
 description: "Personal hobbies and interests."
-showTableOfContents: true
+weight: 3
+showDate: false
+showTableOfContents: false
+showHero: true
+heroStyle: "background"
+layoutBackgroundBlur: true
+layoutBackgroundHeaderSpace: true 
 ---
 
 ## Creative
