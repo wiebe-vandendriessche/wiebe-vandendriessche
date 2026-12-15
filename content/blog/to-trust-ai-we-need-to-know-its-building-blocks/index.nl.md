@@ -1,7 +1,7 @@
 ---
 title: "Om AI te vertrouwen moeten we de bouwstenen kennen"
 date: 2026-08-19
-description: "Om AI te vertrouwen moeten we de bouwstenen kennen"
+description: "AI-ontwikkelaars moeten de bouwstenen van hun systemen bekendmaken, net zoals voedselproducenten. Een opiniestuk, eerst verschenen in De Tijd."
 categories: ["blog-post"]
 draft: false
 featureimagecredit: "Unsplash"

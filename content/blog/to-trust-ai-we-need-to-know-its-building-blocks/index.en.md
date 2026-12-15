@@ -1,7 +1,7 @@
 ---
 title: "To trust AI, we need to know its building blocks"
 date: 2026-08-19
-description: "To trust AI, we need to know its building blocks"
+description: "AI developers should disclose the building blocks of their systems, just like food producers do. An opinion piece, first published in De Tijd."
 categories: ["blog-post"]
 draft: false
 featureimagecredit: "Unsplash"

@@ -1,7 +1,7 @@
 ---
 title: "Cardiovasculaire visualisatie"
 date: 2025-05-03
-description: "Browser-gebaseerde 3D-visualisatie van cardiovasculaire data met VTK.js, inclusief virtuele endoscopie, doorsnede-weergaven en MIP-slicing."
+description: "Een 3D-visualisatie van cardiovasculaire data in de browser met VTK.js, met virtuele endoscopie, doorsnedes en MIP-slicing."
 tags: ["javascript", "vtk", "medical", "visualization", "3d"]
 categories: ["software-project"]
 ---

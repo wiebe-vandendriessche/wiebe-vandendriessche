@@ -1,12 +1,13 @@
 ---
 title: "AIBoMGen CLI Dashboard"
 date: 2026-04-21
-description: "A demo dashboard for AIBoMGen CLI: a Go REST API backed by the AIBoMGen library and a Next.js web frontend for generating, validating, and merging AIBOMs."
-tags: ["go", "typescript", "next.js", "aibom", "cyclonedx", "rest-api", "swagger", "docker"]
+weight: 3
+description: "A browser dashboard for AIBoMGen CLI: generate, validate, score, and merge CycloneDX AIBOMs with the CLI running as WebAssembly, without a backend."
+tags: ["go", "typescript", "react", "vite", "webassembly", "aibom", "cyclonedx"]
 categories: ["software-project"]
 draft: false
 ---
 
 {{< github repo="CRA-tools/AIBoMGen-cli-dashboard" showThumbnail=false >}}
 
-Web-based demo dashboard built on top of the AIBoMGen CLI, combining a Go backend and a [Next.js](https://nextjs.org/) frontend. Provides an interactive interface to generate, validate, and inspect [CycloneDX](https://cyclonedx.org/) AI Bills of Materials. Designed as a [CRACY Project](https://cra-cy.eu/) showcase for making AI/ML [SBOM](https://www.ntia.gov/sbom) generation accessible through a user-friendly UI.
+Web dashboard for the AIBoMGen CLI that runs fully in the browser: [try it online](https://cra-tools.github.io/aibomgen-cli-dashboard/). The CLI's Go library is compiled to [WebAssembly](https://webassembly.org/) and used from a [React](https://react.dev/) frontend, so there is no backend and BOM files never leave your machine. Provides an interactive interface to generate [CycloneDX](https://cyclonedx.org/) AI Bills of Materials for Hugging Face models, check their completeness, validate them, merge them with an existing SBOM, and scan for vulnerabilities. Designed as a [CRACY Project](https://cra-cy.eu/) showcase for making AI/ML [SBOM](https://www.ntia.gov/sbom) generation accessible through a user-friendly UI.

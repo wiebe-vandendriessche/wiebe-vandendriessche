@@ -1,0 +1,6 @@
+{{/* Blowfish's recent-articles/list.html, sorted by date: project weights must not reorder "Recent". */}}
+<section class="space-y-10 w-full">
+  {{ range first .Site.Params.homepage.showRecentItems (where .Site.RegularPages "Type" "in" .Site.Params.mainSections).ByDate.Reverse }}
+    {{ partial "article-link/simple.html" . }}
+  {{ end }}
+</section>

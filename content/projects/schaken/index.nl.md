@@ -1,9 +1,10 @@
 ---
 title: "Schaken"
 date: 2023-05-22
-description: "Browser-gebaseerd schaakspel gebouwd met HTML, CSS en JavaScript."
+description: "Een schaakspel in de browser gebouwd met HTML, CSS en JavaScript, met partijen tussen spelers, bots als tegenstander en puzzels."
 tags: ["javascript", "html", "css", "chess"]
 categories: ["software-project"]
+draft: true
 ---
 
 {{< github repo="wiebe-vandendriessche/schaken" showThumbnail=false >}}

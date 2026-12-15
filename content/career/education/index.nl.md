@@ -1,6 +1,6 @@
 ---
 title: "Opleiding"
-description: "Opleiding en academische achtergrond."
+description: "Mijn doctoraat en master in de industri\u00eble wetenschappen: informatica aan de Universiteit Gent, en mijn eerdere opleiding."
 weight: 2
 aliases: ["/other/education/"]
 showDate: false

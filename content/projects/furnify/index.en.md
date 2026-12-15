@@ -1,7 +1,7 @@
 ---
 title: "Furnify"
 date: 2024-05-20
-description: "Interactive 3D room configurator built with React Three Fiber and Vite, allowing users to design and furnish rooms with Furnify modules."
+description: "An interactive 3D room configurator built with React Three Fiber and Vite, for designing rooms and furnishing them with Furnify modules."
 tags: ["javascript", "typescript", "react", "three.js", "3d"]
 categories: ["software-project"]
 ---

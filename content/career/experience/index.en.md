@@ -1,6 +1,6 @@
 ---
 title: "Experience"
-description: "Professional and academic experience."
+description: "My work as a PhD researcher and teaching assistant at Ghent University, my open-source contributions and my internship."
 weight: 1
 showDate: false
 showTableOfContents: false
@@ -19,7 +19,7 @@ Research on AI security in software supply chains: making the building blocks of
 {{< /timelineItem >}}
 
 {{< timelineItem icon="graduation-cap" md=true header="Teaching Assistant" badge="2025 - Present" subheader="Ghent University" >}}
-Teaching in Systems Design and Distributed Data Processing, and supervising master theses. See [Teaching]({{< relref "teaching" >}}).
+Teaching in Systems Design, Distributed Data Processing, and Network Hacking and Protection, and supervising master theses. See [Teaching]({{< relref "teaching" >}}).
 {{< /timelineItem >}}
 
 {{< timelineItem icon="github" md=true header="Open Source Contributor" badge="2025 - Present" subheader="OWASP CycloneDX" >}}

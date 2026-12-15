@@ -1,7 +1,7 @@
 ---
 title: "SBOM-workshop"
 date: 2026-01-27
-description: "Hands-on workshop over Software Bill of Materials: genereer, onderteken, scan en visualiseer SBOMs voor supply chain beveiliging."
+description: "Een hands-on workshop over Software Bills of Materials: SBOMs genereren, ondertekenen, scannen en visualiseren voor supply chain security."
 tags: ["go", "sbom", "security", "github-actions", "workshop"]
 categories: ["workshop"]
 ---

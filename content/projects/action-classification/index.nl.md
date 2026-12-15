@@ -1,7 +1,7 @@
 ---
 title: "Actieclassificatie"
 date: 2025-05-01
-description: "Machine learning project voor het classificeren van menselijke acties uit video- of sensordata met Jupyter Notebooks."
+description: "Een machinelearningproject dat menselijke acties classificeert op basis van videodata, en klassieke technieken vergelijkt met een introductie tot deep learning."
 tags: ["machine-learning", "python", "jupyter", "classification"]
 categories: ["software-project"]
 ---

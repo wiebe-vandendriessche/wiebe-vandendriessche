@@ -1,7 +1,7 @@
 ---
 title: "Action Classification"
 date: 2025-05-01
-description: "Machine learning project for classifying human actions from video or sensor data using Jupyter Notebooks."
+description: "A machine learning project that classifies human actions from video data, comparing classical techniques with introductory deep learning."
 tags: ["machine-learning", "python", "jupyter", "classification"]
 categories: ["software-project"]
 ---
