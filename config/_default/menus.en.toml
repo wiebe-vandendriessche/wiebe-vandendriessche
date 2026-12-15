@@ -63,7 +63,7 @@
 
 [[footer]]
   name = "RSS"
-  url = "/index.xml"
+  url = "/blog/index.xml"
   weight = 20
   pre = "rss"
 

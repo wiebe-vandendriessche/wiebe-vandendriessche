@@ -1,7 +1,7 @@
 ---
 title: "The Beginning of the Homelab Bug"
 date: 2026-11-24
-description: "The Beginning of the Homelab Bug"
+description: "How a dusty 2014 laptop became my home server, running Vaultwarden, Immich and more, and how I reach it safely with Tailscale and Cloudflare."
 categories: ["blog-post"]
 draft: false
 ---

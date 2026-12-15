@@ -1,6 +1,6 @@
 ---
 title: "Ervaring"
-description: "Professionele en academische ervaring."
+description: "Mijn werk als doctoraatsonderzoeker en onderwijsassistent aan de Universiteit Gent, mijn opensourcebijdragen en mijn stage."
 weight: 1
 showDate: false
 showTableOfContents: false
@@ -19,7 +19,7 @@ Onderzoek naar AI-beveiliging in software supply chains: de bouwstenen van AI-sy
 {{< /timelineItem >}}
 
 {{< timelineItem icon="graduation-cap" md=true header="Onderwijsassistent" badge="2025 - Heden" subheader="Universiteit Gent" >}}
-Onderwijs in Systeemontwerp en Gedistribueerde Gegevensverwerking, en begeleiding van masterproeven. Zie [Onderwijs]({{< relref "teaching" >}}).
+Onderwijs in Systeemontwerp, Gedistribueerde Gegevensverwerking, en Netwerkhacking en -bescherming, en begeleiding van masterproeven. Zie [Onderwijs]({{< relref "teaching" >}}).
 {{< /timelineItem >}}
 
 {{< timelineItem icon="github" md=true header="Open-sourcebijdrager" badge="2025 - Heden" subheader="OWASP CycloneDX" >}}

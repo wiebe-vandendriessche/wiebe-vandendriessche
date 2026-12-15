@@ -1,3 +1,4 @@
 ---
 title: "Chess"
+draft: true
 ---

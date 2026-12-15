@@ -1,6 +1,6 @@
 ---
 title: "Education"
-description: "Education and academic background."
+description: "My PhD and master's degree in Information Engineering Technology at Ghent University, and my earlier education."
 weight: 2
 aliases: ["/other/education/"]
 showDate: false
