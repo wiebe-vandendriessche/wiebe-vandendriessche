@@ -1,7 +1,7 @@
 ---
 title: "AIBoMGen Kubeflow Integratie"
 date: 2025-11-04
-description: "Een proof-of-concept die ML Metadata (MLMD) uit Kubeflow-pipelines extraheert en CycloneDX AIBOMs genereert met volledige lineage en een interactieve BOM-viewer."
+description: "Een proof-of-concept die ML Metadata (MLMD) uit Kubeflow-pipelines omzet in CycloneDX AIBOMs met volledige lineage en een interactieve BOM-viewer."
 tags: ["python", "kubeflow", "mlmd", "aibom", "cyclonedx", "docker", "react", "vite"]
 categories: ["software-project"]
 draft: true

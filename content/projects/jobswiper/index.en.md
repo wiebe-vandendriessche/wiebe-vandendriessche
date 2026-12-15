@@ -1,7 +1,7 @@
 ---
 title: "JobSwiper"
 date: 2024-12-20
-description: "Tinder-style job matching microservices application with an API gateway, JWT auth, ElasticSearch recommendations, and a SAGA pattern for distributed transactions."
+description: "A Tinder-style job matching application built with microservices, with an API gateway, Elasticsearch recommendations and distributed transactions."
 tags: ["python", "javascript", "java", "microservices", "docker", "elasticsearch", "rabbitmq"]
 categories: ["software-project"]
 ---

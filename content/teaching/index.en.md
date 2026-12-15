@@ -15,6 +15,7 @@ showPagination: false
 |---|---|---|
 | Systems Design (microservices) | dr. ing. Merlijn Sebrechts | Redesigning the course project, coaching students and evaluation |
 | Distributed Data Processing | prof. dr. Bruno Volckaert | Teaching the lab on streaming technologies such as Apache Kafka and Spark Streaming |
+| Network Hacking and Protection | prof. dr. Bruno Volckaert | Teaching the lab on network hardening, including firewall rules, a DMZ and a jump server |
 
 ## Master theses
 

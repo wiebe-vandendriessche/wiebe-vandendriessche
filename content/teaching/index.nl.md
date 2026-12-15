@@ -15,6 +15,7 @@ showPagination: false
 |---|---|---|
 | Systeemontwerp (microservices) | dr. ing. Merlijn Sebrechts | Herontwerp van het project, begeleiding van studenten en evaluatie |
 | Gedistribueerde Gegevensverwerking | prof. dr. Bruno Volckaert | Geven van het practicum over streamingtechnologie zoals Apache Kafka en Spark Streaming |
+| Netwerkhacking en -bescherming | prof. dr. Bruno Volckaert | Geven van het practicum over network hardening, met onder meer firewallregels, een DMZ en een jump server |
 
 ## Masterproeven
 

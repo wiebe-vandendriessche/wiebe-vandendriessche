@@ -1,3 +1,4 @@
 ---
 title: "Schaken"
+draft: true
 ---

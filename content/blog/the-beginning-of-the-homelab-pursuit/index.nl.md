@@ -1,7 +1,7 @@
 ---
 title: "Het begin van de homelab microbe"
 date: 2026-11-24
-description: "Het begin van de homelab microbe"
+description: "Hoe een stoffige laptop uit 2014 mijn thuisserver werd, met onder meer Vaultwarden en Immich, en hoe ik die veilig bereik via Tailscale en Cloudflare."
 categories: ["blog-post"]
 draft: false
 ---
